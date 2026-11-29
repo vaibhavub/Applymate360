@@ -1,7 +1,7 @@
 
 import streamlit as st
 import re
-from modules.roadmaps import render_roadmap_page
+from roadmaps import render_roadmap_page
 from datetime import date
 
 from database import (
